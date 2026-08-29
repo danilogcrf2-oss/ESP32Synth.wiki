@@ -1,6 +1,6 @@
 # Welcome to the ESP32Synth Wiki
 
-**ESP32Synth** is a highly optimized, ultra-efficient, polyphonic synthesizer library for ESP32 and ESP32-S3 microcontrollers. 
+**ESP32Synth** is a highly optimized, ultra-efficient, polyphonic synthesizer library for ESP32 microcontrollers. It has been tested on the S3 and the classic model but is compatible with all others. 
 
 Designed for raw performance, it uses 100% fixed-point 32-bit math in its hot paths. **Zero floats. Zero compromises.** This allows it to render hundreds of simultaneous voices (up to 500 on the ESP32-S3) while maintaining pristine audio quality at 48kHz.
 
