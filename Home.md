@@ -36,3 +36,5 @@ void loop() {
 ```
 
 The example above initializes the synthesizer via I2S using standard pins (BCK=4, WS=15, DATA=2) and plays a middle C (C4).
+
+TODO: obviously complete this...
